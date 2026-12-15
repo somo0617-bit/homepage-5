@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 소상공인 5분 완성 모바일 홈페이지 5종 패키지 (39,000원)
+Sitemap: https://somo0617-bit.github.io/homepage-5/sitemap.xml

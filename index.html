@@ -29,12 +29,12 @@
 ══════════════════════════════════════════════════════════════════════
   [판매자용] 패키지 판매페이지
 ══════════════════════════════════════════════════════════════════════
-  · 연락처는 아래 두 곳만 쓰면 됩니다.
-      전화 010-9723-0867 / 이메일 loveboy1000@naver.com
+  · 신청 접수: 신청 버튼이 Google Forms 신청서(39,000원 패키지 프리필)로 연결됩니다.
+      신청서에서 이메일·성함을 받아 개별 안내합니다. (페이지에 연락처·계좌 표시 없음)
   · 5종 미리보기 이미지는 이 파일 안에 그대로 들어 있어(내장), 이 HTML 하나만
       올려도 판매페이지가 그대로 보입니다. (다른 파일 필요 없음)
-  · 결제 링크: 아래 스크립트의 PAY_URL 에 주소를 넣으면 '구매하기' 버튼이
-      그 주소로 이동합니다. 비어 있으면 전화 주문으로 연결됩니다.
+  · 신청 링크: 아래 스크립트의 PAY_URL 에 주소를 넣으면 '신청하기' 버튼이
+      그 주소로 이동합니다.
 ══════════════════════════════════════════════════════════════════════
 -->
 <style>
@@ -294,7 +294,7 @@
     "priceCurrency": "KRW",
     "price": "39000",
     "availability": "https://schema.org/InStock",
-    "seller": { "@type": "Organization", "name": "모바일 홈페이지 5종 패키지", "telephone": "+82-10-9723-0867", "email": "loveboy1000@naver.com" }
+    "seller": { "@type": "Organization", "name": "모바일 홈페이지 5종 패키지" }
   }
 }
 </script>
@@ -347,8 +347,8 @@
         </div>
 
         <div class="cta-row">
-          <a class="btn btn-buy" href="#buy"><svg class="i"><use href="#ic-won"/></svg>39,000원에 구매하기</a>
-          <a class="btn btn-line" href="tel:01097230867"><svg class="i"><use href="#ic-phone"/></svg>전화로 문의</a>
+          <a class="btn btn-buy" href="#buy"><svg class="i"><use href="#ic-won"/></svg>39,000원 패키지 신청하기</a>
+          <a class="btn btn-line" href="https://docs.google.com/forms/d/e/1FAIpQLScHkMgae0bLwQms7L6JrKGx7cnRl9qP_CHWhlTdNp7Ej_kGZw/viewform?usp=pp_url&entry.878974770=%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%205%EC%A2%85%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%2839%2C000%EC%9B%90%29" target="_blank" rel="noopener"><svg class="i"><use href="#ic-edit"/></svg>신청서 작성하기</a>
         </div>
 
         <ul class="trust">
@@ -608,22 +608,15 @@
         <span class="v">39,000<small>원</small></span>
       </div>
 
-      <!-- ▼▼▼ 결제 링크 교체 자리 ▼▼▼
-           토스페이먼츠·스마트스토어·크몽·Stripe 등 결제 페이지를 만들었다면
-           이 버튼의 href 를 그 주소로 바꾸세요. (스크립트의 PAY_URL 도 함께)
-           지금은 비어 있어 전화 주문으로 연결됩니다. -->
-      <a class="btn btn-buy" id="buyBtn" href="tel:01097230867">
-        <svg class="i"><use href="#ic-won"/></svg><span id="buyBtnText">39,000원에 구매하기</span>
+      <!-- ▼▼▼ 신청 링크 자리 ▼▼▼
+           Google Forms 신청서(39,000원 패키지 프리필)로 연결됩니다. -->
+      <a class="btn btn-buy" id="buyBtn" href="https://docs.google.com/forms/d/e/1FAIpQLScHkMgae0bLwQms7L6JrKGx7cnRl9qP_CHWhlTdNp7Ej_kGZw/viewform?usp=pp_url&entry.878974770=%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%205%EC%A2%85%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%2839%2C000%EC%9B%90%29" target="_blank" rel="noopener">
+        <svg class="i"><use href="#ic-won"/></svg><span id="buyBtnText">39,000원 패키지 신청하기</span>
       </a>
 
-      <div class="ways">
-        <a href="tel:01097230867"><span><b>전화 주문</b><br><span>바로 결제·파일 전송</span></span><b>010-9723-0867</b></a>
-        <a href="mailto:loveboy1000@naver.com?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%205%EC%A2%85%20%ED%8C%A8%ED%82%A4%EC%A7%80%5D%20%EA%B5%AC%EB%A7%A4%20%EB%AC%B8%EC%9D%98">
-          <span><b>이메일 문의</b><br><span>입금 계좌·세금계산서 안내</span></span><b>loveboy1000@naver.com</b></a>
-      </div>
-
       <p class="fine">
-        · 파일은 결제 확인 후 이메일 또는 카카오톡으로 보내드립니다.<br>
+        · 신청 버튼을 누르면 신청서가 열립니다. 상품(39,000원 패키지)이 미리 선택되어 있으니 이메일·성함을 적어 제출해 주세요. 입력하신 이메일로 입금 안내와 파일 전달 안내를 보내드립니다.<br>
+        · 파일은 입금 확인 후 이메일 또는 카카오톡으로 보내드립니다.<br>
         · 디지털 파일 특성상 전송 후 단순 변심 반품은 어렵습니다. 대신 수정 1회를 무료로 도와드립니다.<br>
         · 구매한 파일은 본인 또는 고객 가게의 홈페이지 제작에 사용하실 수 있습니다.
       </p>
@@ -659,8 +652,8 @@
           손님의 90% 이상이 휴대폰으로 보기 때문에 모바일을 기준으로 잡았습니다.</p></details></li>
 
       <li><details><summary><span class="q">Q</span>결제는 어떻게 하나요?<span class="plus">+</span></summary>
-        <p>지금은 전화(010-9723-0867) 또는 이메일(loveboy1000@naver.com)로 주문을 받고,
-          입금 확인 후 파일을 보내드립니다. 온라인 결제 링크는 준비되는 대로 이 페이지에 연결됩니다.</p></details></li>
+        <p>신청 버튼을 누르면 신청서가 열립니다. 신청서에 이메일과 성함을 적어 제출하시면
+          입력하신 이메일로 입금 안내와 파일 전달 안내를 보내드리고, 입금 확인 후 파일을 보내드립니다.</p></details></li>
     </ul>
   </div>
 </section>
@@ -672,12 +665,11 @@
     <h2>오늘 올리면<br>오늘 주소가 생깁니다</h2>
     <p>가게 이름과 전화번호만 준비되면 됩니다. 나머지는 파일이 이미 하고 있습니다.</p>
     <div class="cta-row">
-      <a class="btn btn-buy" href="#buy"><svg class="i"><use href="#ic-won"/></svg>39,000원에 구매하기</a>
-      <a class="btn btn-line" href="mailto:loveboy1000@naver.com"><svg class="i"><use href="#ic-mail"/></svg>이메일로 문의</a>
+      <a class="btn btn-buy" href="#buy"><svg class="i"><use href="#ic-won"/></svg>39,000원 패키지 신청하기</a>
+      <a class="btn btn-line" href="https://docs.google.com/forms/d/e/1FAIpQLScHkMgae0bLwQms7L6JrKGx7cnRl9qP_CHWhlTdNp7Ej_kGZw/viewform?usp=pp_url&entry.878974770=%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%205%EC%A2%85%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%2839%2C000%EC%9B%90%29" target="_blank" rel="noopener"><svg class="i"><use href="#ic-edit"/></svg>신청서 작성하기</a>
     </div>
     <p class="contact">
-      전화 <a href="tel:01097230867">010-9723-0867</a> · 이메일 <a href="mailto:loveboy1000@naver.com">loveboy1000@naver.com</a><br>
-      평일 09:00 – 19:00 (문자·이메일은 24시간 접수)
+      신청서 접수 후 입력하신 이메일로 입금 안내와 파일 전달 안내를 보내드립니다.
     </p>
   </div>
 </section>
@@ -685,14 +677,14 @@
 <footer class="foot">
   <div class="wrap">
     <div><b>소상공인 5분 완성 모바일 홈페이지 5종 패키지</b></div>
-    <div>판매 문의 010-9723-0867 · loveboy1000@naver.com</div>
+    <div>신청·문의: 페이지의 신청 버튼으로 접수</div>
     <div>© 2026. All rights reserved. 템플릿의 디자인·코드는 구매자에게 사용권이 부여되며, 파일 자체의 재판매는 제외됩니다.</div>
   </div>
 </footer>
 
 <script>
-  /* ── 결제 링크: 주소를 넣으면 이 버튼이 결제 페이지로 이동합니다 ── */
-  var PAY_URL = ""; // 예: "https://toss.me/내아이디" 또는 스마트스토어 상품 주소
+  /* ── 신청 링크: Google Forms 신청서(39,000원 패키지 프리필)로 연결 ── */
+  var PAY_URL = "https://docs.google.com/forms/d/e/1FAIpQLScHkMgae0bLwQms7L6JrKGx7cnRl9qP_CHWhlTdNp7Ej_kGZw/viewform?usp=pp_url&entry.878974770=%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%205%EC%A2%85%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%2839%2C000%EC%9B%90%29";
   document.addEventListener('DOMContentLoaded', function(){
     var btn = document.getElementById('buyBtn');
     if (PAY_URL && btn) {
@@ -700,7 +692,7 @@
       btn.setAttribute('target', '_blank');
       btn.setAttribute('rel', 'noopener');
       var t = document.getElementById('buyBtnText');
-      if (t) t.textContent = '39,000원 결제하고 받기';
+      if (t) t.textContent = '39,000원 패키지 신청하기';
     }
   });
 </script>

@@ -247,6 +247,26 @@
   .final .contact{margin-top:22px;font-size:12px;color:#A99C8A;line-height:2}
   .final .contact a{color:#F1E3CC;font-weight:800;border-bottom:1px solid rgba(241,227,204,.35)}
 
+  /* 추천 번들 (1인 사업자 업무 키트) */
+  .kit{display:grid;gap:13px;margin-top:24px}
+  .kit-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 18px 18px;
+    display:flex;flex-direction:column;gap:9px;box-shadow:0 1px 0 rgba(18,22,28,.03)}
+  .kit-card-main{border:1.5px solid var(--gold);background:linear-gradient(180deg,#FFFDF7,#FBF3E2)}
+  .kit-tag{align-self:flex-start;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--gold-deep);
+    background:#F4EBD9;border-radius:999px;padding:4px 10px}
+  .kit-card h3{margin:2px 0 0;font-size:17px;line-height:1.35;letter-spacing:-.02em}
+  .kit-card p{margin:0;font-size:12.5px;line-height:1.8;color:var(--mut)}
+  .kit-price{display:flex;align-items:baseline;gap:8px;margin-top:2px}
+  .kit-price b{font-size:20px;letter-spacing:-.03em;color:var(--ink)}
+  .kit-price span{font-size:11px;color:var(--mut-2)}
+  .kit-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:48px;margin-top:4px;
+    border-radius:12px;font-size:14px;font-weight:800;text-decoration:none;transition:transform .15s ease}
+  .kit-btn:active{transform:translateY(1px)}
+  .kit-btn .i{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .kit-btn-free{background:#F2EADD;color:#4A3B26;border:1px solid rgba(18,22,28,.1)}
+  .kit-btn-paid{background:linear-gradient(140deg,#F5DFB0,#D6AE64 55%,#B8923F);color:#21180A}
+  .kit-fine{margin:14px 0 0;font-size:11.5px;line-height:1.8;color:var(--mut-2)}
+
   .foot{background:#0C1014;color:#8A8175;font-size:11px;line-height:1.9;padding:22px 0 26px}
   .foot b{color:#C6B8A4;font-size:11.5px}
   .foot .wrap{display:grid;gap:5px}
@@ -272,6 +292,9 @@
     .steps{grid-template-columns:repeat(3,1fr)}
     .steps li{padding:52px 18px 18px}
     .steps .n{top:16px}
+    .kit{grid-template-columns:1fr 1fr;gap:16px}
+    .kit-card{padding:24px 22px 20px}
+    .kit-card h3{font-size:18.5px}
     .sec{padding:78px 0}
     .final .wrap{padding:66px 20px 70px}
   }
@@ -658,7 +681,36 @@
   </div>
 </section>
 
-<!-- ══ 9. 마지막 CTA ══ -->
+<!-- ══ 9. 함께 쓰면 좋은 (1인 사업자 업무 키트 · 래피드) ══ -->
+<section class="sec alt" id="kit">
+  <div class="wrap">
+    <span class="kicker">함께 쓰면 좋은</span>
+    <h2>홈페이지 열었으니<br>알리는 글도 5분 만에</h2>
+    <p class="sub">가게 소개글, 네이버 블로그, 인스타 캡션, 견적서 문구까지 — 혼자 일하는 사장님은 이 글 쓰는 시간에 하루가 갑니다. 소상공인·1인 사업자용 AI 업무 키트로 그 일을 AI에게 넘기세요.</p>
+
+    <div class="kit">
+      <div class="kit-card">
+        <span class="kit-tag">무료 체험 · 0원</span>
+        <h3>AI 영업 프롬프트 핵심 7선</h3>
+        <p>가게 소개글, 블로그 첫 문단, 인스타 캡션, 손님 문의 응대 답변까지. 그대로 복사해 붙이면 되는 프롬프트 7개입니다.</p>
+        <div class="kit-price"><b>0원</b><span>먼저 맛보기로 받아보세요</span></div>
+        <a class="kit-btn kit-btn-free" href="https://www.latpeed.com/products/vreQa" target="_blank" rel="noopener">무료로 받기<svg class="i"><use href="#ic-arrow"/></svg></a>
+      </div>
+
+      <div class="kit-card kit-card-main">
+        <span class="kit-tag">풀패키지 · 24,000원</span>
+        <h3>1인 사업자 올인원 업무 키트</h3>
+        <p>AI 프롬프트 50선 + 매출·견적·거래처 관리 CSV 템플릿. 혼자서 영업하고 계산하고 글까지 쓰는 사장님의 사무실 서랍을 통째로 담았습니다.</p>
+        <div class="kit-price"><b>24,000원</b><span>카드결제 후 바로 다운로드</span></div>
+        <a class="kit-btn kit-btn-paid" href="https://www.latpeed.com/products/RJciP" target="_blank" rel="noopener">24,000원에 받기<svg class="i"><use href="#ic-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <p class="kit-fine">※ 위 두 상품은 홈페이지 5종 패키지(39,000원)와 별도 상품입니다. 버튼을 누르면 래피드 결제 페이지가 열리고, 결제·다운로드는 그곳에서 이뤄집니다.</p>
+  </div>
+</section>
+
+<!-- ══ 10. 마지막 CTA ══ -->
 <section class="final" id="contact">
   <div class="wrap">
     <span class="kicker" style="color:var(--gold)">Start</span>
